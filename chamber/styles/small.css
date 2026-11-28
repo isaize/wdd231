@@ -304,7 +304,7 @@ footer h3 {
 
 .cta-button {
     background-color: #0056b3;
-    color: #fff;
+    color: white;
     padding: 10px 20px;
     border: none;
     border-radius: 5px;
@@ -317,7 +317,7 @@ footer h3 {
 }
 
 .cta-button:hover {
-    background-color: #00060b;
+    background-color: black;
 }
 
 /* CURRENT EVENTS */
@@ -344,7 +344,7 @@ footer h3 {
     box-sizing: border-box;
     margin: 0;
     padding: 20px;
-    border: 1px solid #ddd;
+    border: 1px solid white;
     border-radius: 10px;
     box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
     background-color: cornsilk;
@@ -364,7 +364,7 @@ footer h3 {
 
 section {
     border: 1px solid black;
-    background-color: gainsboro;
+    background-color: white;
     border-radius: 10px;
     text-align: center;
 }
@@ -417,10 +417,10 @@ section #weather-icon {
 .spotlight-card {
     margin: 15px 0;
     padding: 20px;
-    border: 1px solid #ccc;
+    border: 1px solid grey;
     border-radius: 10px;
     text-align: center;
-    background-color: #fff;
+    background-color: white;
 }
 
 .spotlight-card img {
@@ -453,8 +453,8 @@ section #weather-icon {
     max-width: 800px;
     margin: 40px auto;
     padding: 20px;
-    background-color: #fff;
-    border: 1px solid #ddd;
+    background-color: white;
+    border: 1px solid grey;
     box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
 }
 
@@ -483,7 +483,7 @@ textarea {
     height: 40px;
     margin-bottom: 20px;
     padding: 10px;
-    border: 1px solid #ccc;
+    border: 1px solid white;
     border-radius: 4px;
 }
 
@@ -496,7 +496,7 @@ input[type="submit"] {
     width: 100%;
     height: 40px;
     background-color: #0056b3;
-    color: #fff;
+    color: white;
     padding: 10px;
     border: none;
     border-radius: 4px;
@@ -509,7 +509,7 @@ input[type="submit"]:hover {
 
 input[type="submit"]:focus {
     outline: none;
-    box-shadow: 0 0 0 2px #fff, 0 0 0 4px #007bff;
+    box-shadow: 0 0 0 2px white, 0 0 0 4px #007bff;
 }
 
 .membership-section {
@@ -523,8 +523,8 @@ input[type="submit"]:focus {
 }
 
 div.card {
-    background-color: #fff;
-    border: 1px solid #ddd;
+    background-color: white;
+    border: 1px solid grey;
     padding: 20px;
     border-radius: 4px;
     box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
@@ -565,7 +565,7 @@ div.card h3 {
 
 div.card:focus-within {
     outline: none;
-    box-shadow: 0 0 0 2px #fff, 0 0 0 4px #4CAF50;
+    box-shadow: 0 0 0 2px white, 0 0 0 4px #4CAF50;
 }
 
 dialog {
@@ -580,10 +580,10 @@ dialog::backdrop {
 }
 
 dialog .modal-content {
-    background-color: #fff;
+    background-color: white;
     margin: 15% auto;
     padding: 20px;
-    border: 1px solid #888;
+    border: 1px solid grey;
     width: 80%;
     max-width: 600px;
     border-radius: 4px;
@@ -591,7 +591,7 @@ dialog .modal-content {
 }
 
 .close {
-    color: #aaa;
+    color: grey;
     float: right;
     font-size: 28px;
     font-weight: bold;
@@ -604,12 +604,12 @@ dialog .modal-content {
 
 .close:focus {
     outline: none;
-    box-shadow: 0 0 0 2px #fff, 0 0 0 4px #007bff;
+    box-shadow: 0 0 0 2px #fff, 0 0 0 4px black;
 }
 
 #results {
     background-color: #F4F1DE;
     padding: 0 1rem;
-    border: 1px solid #E07A5F;
+    border: 1px solid black;
     border-radius: 6px;
 }
