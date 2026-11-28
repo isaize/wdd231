@@ -1,0 +1,117 @@
+/* Activity Instructions
+Build each of the following CSS animations using CodePen or by creating a simple page.
+
+Use the animation shorthand, @keyframes, and transform to create the following "loading ..." animation:
+Check Your Understanding
+This code assumes that there is a div with a class of loader. */
+
+.animations {
+    position: relative;
+    /* positions the gear relative to the loader */
+    margin: 2rem;
+    width: 50px;
+    /* width of the loader */
+    height: 50px;
+    /* height of the loader */
+    border: 5px solid transparent;
+    /* border width */
+    border-color: #999 transparent #999 transparent;
+    /* border colors (4 - 2 transparent) */
+    border-radius: 50%;
+    /* make it round */
+    animation: spin 1.5s linear infinite;
+    /* spin animation with duration and continuous */
+    box-shadow: 0 0 1rem rgb(0 0 255 / 40%);
+    /* blueish shadow effect on round div */
+}
+
+.animations::after {
+    content: 'iSai Dev';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    animation: pulse 1.5s ease-in-out infinite;
+}
+
+@keyframes spin {
+    100% {
+        transform: rotate(360deg);
+    }
+
+    /* spin 360 degrees */
+}
+
+@keyframes pulse {
+
+    /* pulse the gear emoji */
+    0%,
+    100% {
+        transform: translate(-50%, -50%) scale(1);
+    }
+
+    /* scale to 1 */
+    50% {
+        transform: translate(-50%, -50%) scale(1.25);
+    }
+
+    /* scale to 1.25 */
+}
+
+/* Now improve your practice activity by using the transition property to create the following animation which activates when the user hovers over the element.
+Check Your Understanding
+This code assumes a second div with a class of loader-t that has the same size, border, and ::after content as the loader above. */
+
+.loader-t {
+    /* a transition on the transform property replaces the spin animation */
+    transition: transform 1.5s linear;
+}
+
+.loader-t {
+    position: relative;
+    /* positions the gear relative to the loader */
+    margin: 2rem;
+    width: 50px;
+    /* width of the loader */
+    height: 50px;
+    /* height of the loader */
+    border: 5px solid transparent;
+    /* border width */
+    border-color: #999 transparent #999 transparent;
+    /* border colors (4 - 2 transparent) */
+    border-radius: 50%;
+    /* make it round */
+    animation: spin 1.5s linear infinite;
+    /* spin animation with duration and continuous */
+    box-shadow: 0 0 1rem rgb(0 0 255 / 40%);
+    /* blueish shadow effect on round div */
+}
+
+.loader-t::after {
+    content: 'iSai Dev';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    animation: pulse 1.5s ease-in-out infinite;
+}
+
+
+.loader-t::after {
+    /* a transition replaces the pulse animation, and the gear starts hidden at scale(0) */
+    transform: translate(-50%, -50%) scale(0);
+    transition: transform 1.5s ease-in-out;
+    font-size: 2rem;
+}
+
+.loader-t:hover {
+    transform: rotate(360deg);
+    /* Rotate on hover */
+}
+
+.loader-t:hover::after {
+    transform: translate(-50%, -50%) scale(1.5);
+    /* Scale on hover */
+}
+
+/* Unlike animations, transitions cannot loop. They run once each time the state changes */

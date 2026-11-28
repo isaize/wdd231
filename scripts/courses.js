@@ -82,6 +82,35 @@ const courseContainer = document.querySelector("#course-container");
 const totalCredits = document.querySelector("#total-credits");
 const filterButtons = document.querySelectorAll(".filter-button");
 
+const dialogDetails = document.querySelector("#wdd-details");
+function displayCourseDetails(course) {
+    dialogDetails.innerHTML = `
+    <button id="closeModal" aria-label="Close">❌</button>
+    <h2>${course.subject} ${course.number}</h2>
+    <h3>${course.title}</h3>
+    <p><strong>Credits</strong>: ${course.credits}</p>
+    <p><strong>Certificate</strong>: ${course.certificate}</p>
+    <p>${course.description}</p>
+    <p><strong>Technologies</strong>: ${course.technology.join(', ')}</p>
+  `;
+    di.showModal();
+
+    dialogDetails.querySelector('#closeModal').addEventListener('click', () => {
+        dialogDetails.close();
+    });
+}
+
+// Close the modal when the user clicks outside of it (on the backdrop)
+dialogDetails.addEventListener('click', (event) => {
+    if (event.target === dialogDetails) {
+        dialogDetails.close();
+    }
+});
+
+
+
+
+
 function displayCourses(filter = "all") {
     if (!courseContainer || !totalCredits) return;
     const visibleCourses = filter === "all" ? courses : courses.filter(course => course.subject === filter);
@@ -111,5 +140,6 @@ filterButtons.forEach(button => {
         displayCourses(selectedFilter);
     });
 });
+
 
 displayCourses();
