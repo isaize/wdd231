@@ -35,25 +35,136 @@
 </head>
 
 <body>
-    <h1>Join</h1>
+
     <header class="site-header">
         <img src="images/mutarech.webp" alt="Mutare Chamber of Commerce Logo Image" height="44" width="44">
-        <span class="site-name">Mutare Chamber of Commerce</span>
+        <span class="site-name">Mutare Chamber of Commerce | Join</span>
 
         <button id="nav-button" class="hamburger" type="button" aria-label="Open navigation" aria-expanded="false"
             aria-controls="primary-navigation"></button>
         <nav id="primary-navigation" class="navigation" aria-label="Main navigation">
-            <a href="index.html" class="active">Home</a>
+            <a href="index.html">Home</a>
             <a href="directory.html">Directory</a>
-            <a href="join.html">Join</a>
+            <a href="join.html" class="active">Join</a>
             <a href="discover.html">Discover</a>
         </nav>
     </header>
 
 
-    <main>
+    <main class="join">
+        <h1>Join</h1>
+        <div class="container">
+            <div class="form-section">
+                <h2>Membership Application Form</h2>
+                <form method="GET" action="thankyou.html" class="form">
+                    <label>First Name <input type="text" name="first" required autocomplete="given-name"
+                            title="Your First Name"></label>
+                    <label>Last Name <input type="text" name="last" required autocomplete="family-name"
+                            title="Your Last Name"></label>
+                    <label>title <input type="text" name="title" autocomplete="organization-title"
+                            pattern="[a-zA-Z\s-]{7,}"
+                            title="Please enter a valid title (min 7 characters, alpha, spaces, and hyphens only)"></label>
+                    <label>Email<input type="email" name="email" required placeholder="isaize0@gmail.com"
+                            title="Your Email" autocomplete="email"></label>
+                    <label>Cell Phone<input type="tel" name="phone" autocomplete="tel"
+                            title="A Phone Number with dashes" placeholder="263771905851" required></label>
+                    <label>Business Name<input type="text" name="organization" title="Business Name"
+                            autocomplete="organization" required></label>
 
 
+                    <h3>Select Membership Level</h3>
+                    <label><input type="radio" name="membership" value="NP" checked>NP Membership</label>
+                    <label><input type="radio" name="membership" value="Bronze">Bronze</label>
+                    <label><input type="radio" name="membership" value="silver">Silver</label>
+                    <label><input type="radio" name="membership" value="Gold">Gold </label>
+
+                    <label>Business Description<textarea name="organization-description"
+                            title="Business Description"></textarea></label>
+
+
+                    <h3> Today's Date</h3>
+                    <input type="hidden" name="timestamp" id="timestamp">
+
+                    <input type="submit" value="Submit Membership Application">
+
+                </form>
+
+            </div>
+            <div class="membership-section">
+                <h2>Membership Levels</h2>
+                <div class="membership-cards">
+                    <div class="card">
+                        <h3>NP Membership</h3>
+                        <p>Cost: Free </p>
+                        <a href="#" class="info-link" data-modal="np-modal">Learn More</a>
+                    </div>
+                    <div class="card">
+                        <h3>Bronze Membership</h3>
+                        <p>Cost: $100 annual</p>
+                        <a href="#" class="info-link" data-modal="bronze-modal">Learn More</a>
+                    </div>
+                    <div class="card">
+                        <h3>Silver Membership</h3>
+                        <p>Cost: $200 annual</p>
+                        <a href="#" class="info-link" data-modal="silver-modal">Learn More</a>
+                    </div>
+                    <div class="card">
+                        <h3>Gold Membership</h3>
+                        <p>Cost: $500 annual</p>
+                        <a href="#" class="info-link" data-modal="gold-modal">Learn More</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+        <dialog id="np-modal" class="modal">
+            <div class="modal-content">
+                <button class="close">Close</button>
+                <h2>Non Profit Membership Benefits</h2>
+                <ul>
+                    <li>Basic event access</li>
+                    <li>10% event discount</li>
+                </ul>
+            </div>
+        </dialog>
+        <dialog id="bronze-modal" class="modal">
+            <div class="modal-content">
+                <button class="close">Close</button>
+                <h2>Bronze Membership Benefits</h2>
+                <ul>
+                    <li>All Bronze benefits</li>
+                    <li>Priority event registration</li>
+                    <li>Free entry at the music show</li>
+                </ul>
+            </div>
+        </dialog>
+        <dialog id="silver-modal" class="modal">
+            <div class="modal-content">
+                <button class="close">Close</button>
+                <h2>Silver Membership Benefits</h2>
+                <ul>
+                    <li>All Silver benefits</li>
+                    <li>Home Page Spotlight</li>
+                    <li>Invites to special events</li>
+                    <li>Free seat at the mayor's dinner</li>
+                    <li>VIP access to events</li>
+                </ul>
+            </div>
+        </dialog>
+        <dialog id="gold-modal" class="modal">
+            <div class="modal-content">
+                <button class="close">Close</button>
+                <h2>Gold Membership Benefits</h2>
+                <ul>
+                    <li>All Gold benefits</li>
+                    <li>Exclusive training sessions</li>
+                    <li>Premium advertising position</li>
+                    <li>Free access to all events</li>
+                    <li>Personal concierge service</li>
+                </ul>
+            </div>
+        </dialog>
     </main>
 
 
