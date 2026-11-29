@@ -1,0 +1,221 @@
+:root {
+    --midnight-navy: #0f172a;
+    --cerulean-blue: #0369a1;
+    --emerald-teal: #047857;
+    --charcoal-ink: #1e293b;
+    --cloud-gray: #f8fafc;
+    --pure-white: #ffffff;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: "Inter", Arial, sans-serif;
+    background-color: var(--cloud-gray);
+    color: var(--charcoal-ink);
+    line-height: 1.6;
+}
+
+header,
+footer {
+    background-color: var(--midnight-navy);
+    color: var(--pure-white);
+    text-align: center;
+    padding: 1.75rem 1rem;
+}
+
+header h1 {
+    font-family: "Poppins", sans-serif;
+    font-size: 1.85rem;
+    margin-bottom: 0.35rem;
+}
+
+.subtitle {
+    font-size: 0.95rem;
+    color: var(--cloud-gray);
+}
+
+header nav {
+    margin-top: 1rem;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+}
+
+header nav a {
+    color: var(--pure-white);
+    background-color: var(--cerulean-blue);
+    text-decoration: none;
+    padding: 0.45rem 1rem;
+    border-radius: 5px;
+    font-weight: 500;
+    font-size: 0.95rem;
+}
+
+header nav a:hover,
+header nav a:focus {
+    background-color: var(--emerald-teal);
+    color: var(--pure-white);
+}
+
+main {
+    max-width: 960px;
+    margin: 2rem auto;
+    padding: 0 1rem;
+    display: grid;
+    gap: 1.5rem;
+}
+
+section {
+    background-color: var(--pure-white);
+    border: 1px solid var(--midnight-navy);
+    border-top: 4px solid var(--cerulean-blue);
+    border-radius: 8px;
+    padding: 1.5rem;
+}
+
+h2 {
+    font-family: "Poppins", sans-serif;
+    color: var(--midnight-navy);
+    font-size: 1.35rem;
+    margin-bottom: 0.75rem;
+}
+
+h3 {
+    font-family: "Poppins", sans-serif;
+    color: var(--midnight-navy);
+    font-size: 1.05rem;
+    margin-bottom: 0.35rem;
+}
+
+p {
+    margin-bottom: 0.75rem;
+}
+
+ul {
+    padding-left: 1.5rem;
+}
+
+li {
+    margin-bottom: 0.5rem;
+}
+
+code {
+    background-color: var(--cloud-gray);
+    border: 1px solid var(--charcoal-ink);
+    color: var(--midnight-navy);
+    padding: 0.1rem 0.4rem;
+    border-radius: 4px;
+    font-size: 0.9rem;
+}
+
+/* Color Swatch Cards */
+.color-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 1rem;
+    margin-top: 1rem;
+}
+
+.color-card {
+    border: 1px solid var(--charcoal-ink);
+    border-radius: 6px;
+    padding: 0.85rem;
+    background-color: var(--cloud-gray);
+}
+
+.swatch {
+    height: 56px;
+    border-radius: 4px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 600;
+    margin-bottom: 0.65rem;
+    border: 1px solid var(--midnight-navy);
+}
+
+.swatch-primary {
+    background-color: var(--midnight-navy);
+    color: var(--pure-white);
+}
+
+.swatch-accent {
+    background-color: var(--cerulean-blue);
+    color: var(--pure-white);
+}
+
+.swatch-secondary {
+    background-color: var(--emerald-teal);
+    color: var(--pure-white);
+}
+
+.swatch-charcoal {
+    background-color: var(--charcoal-ink);
+    color: var(--pure-white);
+}
+
+.swatch-bg {
+    background-color: var(--cloud-gray);
+    color: var(--charcoal-ink);
+}
+
+/* Typography Samples */
+.type-sample {
+    border-left: 4px solid var(--emerald-teal);
+    background-color: var(--cloud-gray);
+    padding: 0.85rem 1rem;
+    margin-top: 0.85rem;
+    border-radius: 0 6px 6px 0;
+}
+
+.font-heading-demo {
+    font-family: "Poppins", sans-serif;
+    font-size: 1.15rem;
+}
+
+.font-body-demo {
+    font-family: "Inter", sans-serif;
+    font-size: 1rem;
+}
+
+/* Wireframe Figures */
+.wireframe-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+    margin-top: 1rem;
+}
+
+.wireframe-card {
+    border: 1px solid var(--charcoal-ink);
+    border-radius: 6px;
+    padding: 1rem;
+    background-color: var(--cloud-gray);
+    text-align: center;
+}
+
+.wireframe-card img {
+    max-width: 100%;
+    height: auto;
+    border: 1px solid var(--midnight-navy);
+    background-color: var(--pure-white);
+    margin-bottom: 0.75rem;
+}
+
+figcaption {
+    font-size: 0.92rem;
+    text-align: left;
+}
+
+@media (min-width: 768px) {
+    .wireframe-grid {
+        grid-template-columns: 1fr 1.6fr;
+        align-items: start;
+    }
+}
