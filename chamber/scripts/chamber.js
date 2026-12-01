@@ -342,3 +342,72 @@ if (resultsBox) {
     <p><strong>Business/Organization Name:</strong> ${myInfo.get('organization')}</p>
     <p><strong>Application Submitted On:</strong> ${myInfo.get('timestamp')}</p>
   `};
+
+
+
+// DISCOVER PAGE
+import { places } from '../data/places.mjs';
+
+
+const messageBox = document.querySelector('#visitor-message');
+const msToDays = 86400000; // 1000 * 60 * 60 * 24
+const now = Date.now();
+const lastVisit = Number(localStorage.getItem('mutareLastVisit'));
+
+if (!lastVisit) {
+  messageBox.textContent = "Welcome! Let us know if you have any questions.";
+} else {
+  const timeDiff = now - lastVisit;
+  if (timeDiff < msToDays) {
+    messageBox.textContent = "Back so soon! Awesome!";
+  } else {
+    const daysBetween = Math.floor(timeDiff / msToDays);
+    const dayWord = daysBetween === 1 ? "day" : "days";
+    messageBox.textContent = `You last visited ${daysBetween} ${dayWord} ago.`;
+  }
+}
+localStorage.setItem('mutareLastVisit', now);
+
+
+const showHere = document.querySelector('#allplaces');
+
+function displayItems(placesList) {
+  placesList.forEach((place) => {
+    const card = document.createElement('section');
+    card.classList.add('place-card');
+
+
+    const title = document.createElement('h2');
+    title.textContent = place.name;
+
+
+    const figure = document.createElement('figure');
+    const photo = document.createElement('img');
+    photo.src = `images/${place.photo_link}`;
+    photo.alt = place.name;
+    photo.width = 300;
+    photo.height = 200;
+    photo.loading = 'lazy';
+    figure.appendChild(photo);
+
+    const address = document.createElement('address');
+    address.textContent = place.address;
+
+
+    const desc = document.createElement('p');
+    desc.textContent = place.description;
+
+    // Learn More Button
+    const btn = document.createElement('button');
+    btn.type = 'button';
+    btn.textContent = 'Learn More';
+    btn.addEventListener('click', () => {
+      alert(`${place.name}\nLocation: ${place.address}\n\n${place.description}`);
+    });
+
+    card.append(title, figure, address, desc, btn);
+    showHere.appendChild(card);
+  });
+}
+
+displayItems(places);

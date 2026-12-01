@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Explore the attractions, demographics, and business opportunities of Mutare and the Eastern Highlands of Zimbabwe.">
+    <meta name="author" content="Innocent Saize">
+    <title>Mutare Chamber of Commerce | Join</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Roboto:wght@400;500;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="icon" href="faviconn.ico">
+
+
+    <meta property="og:title" content="Course Home Page- Innocent Saize">
+    <meta property="og:description"
+        content="Discover the innovative world of coding, understanding different modules under each certificate thats builds to a degree.">
+    <meta property="og:url" content="https://isaize.github.io/wdd231/chamber/directory.html">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:image" content="https://isaize.github.io/wdd231/chamber/images/lab.webp">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Course Home Page- Innocent Saize">
+
+    <link rel="stylesheet" href="styles/normalize.css">
+    <link rel="stylesheet" href="styles/small.css">
+    <link rel="stylesheet" href="styles/medium.css">
+    <link rel="stylesheet" href="styles/large.css">
+
+
+    <script type="module" src="scripts/chamber.js" defer></script>
+</head>
+
+<body>
+
+    <header class="site-header">
+        <img src="images/mutarech.webp" alt="Mutare Chamber of Commerce Logo Image" height="44" width="44">
+        <span class="site-name">Mutare Chamber of Commerce</span>
+
+        <button id="nav-button" class="hamburger" type="button" aria-label="Open navigation" aria-expanded="false"
+            aria-controls="primary-navigation"></button>
+        <nav id="primary-navigation" class="navigation" aria-label="Main navigation">
+            <a href="index.html">Home</a>
+            <a href="directory.html">Directory</a>
+            <a href="join.html">Join</a>
+            <a href="discover.html" class="active">Discover</a>
+        </nav>
+    </header>
+    <main class="discover-main">
+        <h1>Discover Mutare: Gateway to the Eastern Highlands</h1>
+
+
+        <aside id="visitor-message" class="visitor-banner" aria-live="polite"></aside>
+
+
+        <section class="area-info">
+            <h2>Why Invest &amp; Visit Mutare?</h2>
+            <p>
+                As the capital of Manicaland Province and Zimbabwe's third-largest city (population ~225,000), Mutare
+                sits strategically along the Beira Corridor linking Zimbabwe to the Indian Ocean port of Beira,
+                Mozambique. Thriving sectors include timber, horticulture, macadamia and tea estates, tourism, and
+                cross-border logistics.
+            </p>
+        </section>
+
+
+        <section id="allplaces" aria-label="Mutare Points of Interest"></section>
+    </main>
+
+    <footer>
+        <h2>Mutare Chamber of Commerce</h2>
+        <div class="footer-left">
+            <p>199 Hebert Chitepo<br>Mutare, Zimbabwe</p>
+            <p>info@mutarechamber.org<br>+263771905851</p>
+        </div>
+        <div class="social-links">
+            <a href="https://facebook.com/innocentsaize" target="_blank">
+                <img src="images/facebook.svg" alt="Facebook" width="40" height="40">
+            </a>
+            <a href="https://linkedin.com/innocentsaize" target="_blank">
+                <img src="images/linkedin.svg" alt="LinkedIn" width="40" height="40">
+            </a>
+            <a href="https://wa.me/263771905851" target="_blank">
+                <img src="images/whatsapp.svg" alt="WhatsApp" width="40" height="40">
+            </a>
+            <a href="https://github.com/isaize/wdd231" target="_blank">
+                <img src="images/gitlab.svg" alt="GitHub" width="40" height="40">
+            </a>
+        </div>
+        <div class="footer-right">
+            <p>&copy; <span id="current-year"></span> | Innocent Saize | Zimbabwe</p>
+            <p id="last-modified"></p>
+        </div>
+    </footer>
+</body>
+
+</html>

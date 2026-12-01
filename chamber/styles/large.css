@@ -85,4 +85,35 @@
         text-align: left;
         padding: 20px 40px;
     }
+
+
+}
+
+/* DISCOVER PAGE */
+@media only screen and (min-width: 1025px) {
+
+    #allplaces {
+        grid-template-columns: 1fr 1fr;
+        gap: 1.5rem;
+        max-width: 100%;
+        margin: 1.5rem auto;
+    }
+
+    .place-card {
+        grid-template-columns: 280px 1fr;
+        grid-template-areas:
+            "name name"
+            "photograph description"
+            "photograph location"
+            "action action";
+    }
+
+    .place-card h2 {
+        border-bottom: 1px solid #e0e0e0;
+        padding-bottom: 0.5rem;
+    }
+
+    .place-card button {
+        margin-top: 0.75rem;
+    }
 }

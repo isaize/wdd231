@@ -1,0 +1,31 @@
+@media only screen and (min-width: 641px) {
+
+    .place-card {
+        grid-template-columns: 300px 1fr;
+        grid-template-areas:
+            "photograph name"
+            "photograph description"
+            "photograph location"
+            "photograph action";
+        column-gap: 1rem;
+        align-items: start;
+        padding-bottom: 0.75rem;
+    }
+
+    .place-card figure {
+        height: 100%;
+        overflow: hidden;
+    }
+
+    .place-card img {
+        height: 100%;
+        min-height: 200px;
+        transition: transform 0.35s ease, filter 0.35s ease;
+    }
+
+
+    .place-card img:hover {
+        transform: scale(1.06);
+        filter: brightness(1.08) contrast(1.05);
+    }
+}
