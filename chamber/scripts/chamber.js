@@ -1,6 +1,6 @@
+import { places } from '../data/places.mjs';
 
-// NAVIGATION & FOOTER 
-
+// NAVIGATION & FOOTER
 const navButton = document.querySelector("#nav-button");
 const navigation = document.querySelector("#primary-navigation");
 
@@ -28,10 +28,7 @@ if (lastModifiedElement) {
   lastModifiedElement.textContent = `Last Modified: ${document.lastModified}`;
 }
 
-
-
 // DIRECTORY & HOMEPAGE SPOTLIGHTS
-
 async function getBusinessData() {
   try {
     const response = await fetch('data/members.json');
@@ -57,11 +54,11 @@ function renderBusinessesGrid(data) {
         <p class="tagline">${business.tagline}</p>
       </div>
       <div class="business-card-content">
-        <img src="${business.image}" alt="Logo" class="business-card-image">
+        <img src="${business.image}" alt="${business.name} logo" class="business-card-image">
         <div class="business-card-info">
           <p>Email: ${business.email}</p>
           <p>Phone: ${business.phone}</p>
-          <p>URL: <a href="#">${business.url}</a></p>
+          <p>URL: <a href="https://${business.url}" target="_blank" rel="noopener">${business.url}</a></p>
         </div>
       </div>
     `;
@@ -84,11 +81,11 @@ function renderBusinessesList(data) {
         <p class="tagline">${business.tagline}</p>
       </div>
       <div class="business-card-content">
-        <img src="${business.image}" alt="Logo" class="business-card-image">
+        <img src="${business.image}" alt="${business.name} logo" class="business-card-image">
         <div class="business-card-info">
           <p>Email: ${business.email}</p>
           <p>Phone: ${business.phone}</p>
-          <p>URL: <a href="#">${business.url}</a></p>
+          <p>URL: <a href="https://${business.url}" target="_blank" rel="noopener">${business.url}</a></p>
         </div>
       </div>
     `;
@@ -137,7 +134,7 @@ function displaySpotlights(businessData) {
       <h3>${member.name}</h3>
       <p>Phone: ${member.phone}</p>
       <p>Address: ${member.address}</p>
-      <p>Website: <a href="https://${member.url}" target="_blank">${member.url}</a></p>
+      <p>Website: <a href="https://${member.url}" target="_blank" rel="noopener">${member.url}</a></p>
       <p>Membership: ${member.membershipLevel}</p>
     `;
 
@@ -145,14 +142,14 @@ function displaySpotlights(businessData) {
   });
 }
 
-//function to initialize directory and homepage
+// Function to initialize directory and homepage
 async function main() {
   const gridButton = document.getElementById('grid-btn');
   const listButton = document.getElementById('list-btn');
   const businessContainer = document.getElementById('business-container');
-  const spotlightContainer = document.getElementById('spotlights');
+  const spotlightContainer = document.querySelector('#spotlights');
 
-  // fetch members.json if on Directory or Home page
+  // Fetch members.json only if on Directory or Home page
   if (!businessContainer && !spotlightContainer) {
     return;
   }
@@ -175,7 +172,6 @@ async function main() {
     if (spotlightContainer) {
       displaySpotlights(businessData);
     }
-
   } catch (error) {
     console.error('Error initializing the page:', error);
   }
@@ -183,9 +179,7 @@ async function main() {
 
 main();
 
-
 // HOME PAGE WEATHER
-
 const myCity = document.querySelector('#city');
 const weatherIconContainer = document.querySelector('#weather-icon-container');
 const temperature = document.querySelector('#temperature');
@@ -297,10 +291,7 @@ if (myCity && forecastElement) {
   forecastFetch();
 }
 
-
-
-// JOIN PAGE 
-
+// JOIN PAGE
 const timestampField = document.querySelector('#timestamp');
 
 if (timestampField) {
@@ -325,10 +316,7 @@ if (timestampField) {
   });
 }
 
-
-
-// Display Form Results)
-
+// THANK YOU PAGE (Display Form Results)
 const resultsBox = document.querySelector('#results');
 
 if (resultsBox) {
@@ -341,45 +329,38 @@ if (resultsBox) {
     <p><strong>Mobile Phone:</strong> ${myInfo.get('phone')}</p>
     <p><strong>Business/Organization Name:</strong> ${myInfo.get('organization')}</p>
     <p><strong>Application Submitted On:</strong> ${myInfo.get('timestamp')}</p>
-  `};
-
-
+  `;
+}
 
 // DISCOVER PAGE
-import { places } from '../data/places.mjs';
-
-
 const messageBox = document.querySelector('#visitor-message');
-const msToDays = 86400000; // 1000 * 60 * 60 * 24
-const now = Date.now();
-const lastVisit = Number(localStorage.getItem('mutareLastVisit'));
-
-if (!lastVisit) {
-  messageBox.textContent = "Welcome! Let us know if you have any questions.";
-} else {
-  const timeDiff = now - lastVisit;
-  if (timeDiff < msToDays) {
-    messageBox.textContent = "Back so soon! Awesome!";
-  } else {
-    const daysBetween = Math.floor(timeDiff / msToDays);
-    const dayWord = daysBetween === 1 ? "day" : "days";
-    messageBox.textContent = `You last visited ${daysBetween} ${dayWord} ago.`;
-  }
-}
-localStorage.setItem('mutareLastVisit', now);
-
-
 const showHere = document.querySelector('#allplaces');
 
-function displayItems(placesList) {
-  placesList.forEach((place) => {
+if (messageBox && showHere) {
+  const msToDays = 86400000;
+  const now = Date.now();
+  const lastVisit = Number(localStorage.getItem('mutareLastVisit'));
+
+  if (!lastVisit) {
+    messageBox.textContent = "Welcome! Let us know if you have any questions.";
+  } else {
+    const timeDiff = now - lastVisit;
+    if (timeDiff < msToDays) {
+      messageBox.textContent = "Back so soon! Awesome!";
+    } else {
+      const daysBetween = Math.floor(timeDiff / msToDays);
+      const dayWord = daysBetween === 1 ? "day" : "days";
+      messageBox.textContent = `You last visited ${daysBetween} ${dayWord} ago.`;
+    }
+  }
+  localStorage.setItem('mutareLastVisit', now);
+
+  places.forEach((place) => {
     const card = document.createElement('section');
     card.classList.add('place-card');
 
-
     const title = document.createElement('h2');
     title.textContent = place.name;
-
 
     const figure = document.createElement('figure');
     const photo = document.createElement('img');
@@ -393,11 +374,9 @@ function displayItems(placesList) {
     const address = document.createElement('address');
     address.textContent = place.address;
 
-
     const desc = document.createElement('p');
     desc.textContent = place.description;
 
-    // Learn More Button
     const btn = document.createElement('button');
     btn.type = 'button';
     btn.textContent = 'Learn More';
@@ -409,5 +388,3 @@ function displayItems(placesList) {
     showHere.appendChild(card);
   });
 }
-
-displayItems(places);
