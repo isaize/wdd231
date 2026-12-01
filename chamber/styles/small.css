@@ -6,7 +6,7 @@
     --bg-light: #f7f7f7;
     --bg-white: #ffffff;
     --border-color: #cccccc;
-    --shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+    --shadow: 0 2px 6px #00000026;
 }
 
 * {
@@ -20,6 +20,21 @@ body {
     color: var(--text-dark);
 }
 
+/* SHARED SURFACES */
+.site-header,
+.site-name,
+h1,
+.cards,
+.spotlight-card,
+.join,
+.thankyou,
+div.card {
+    background: var(--bg-white);
+    border: 1px solid var(--border-color);
+    border-radius: 10px;
+    box-shadow: var(--shadow);
+}
+
 /* HEADER & NAVIGATION */
 .site-header {
     display: grid;
@@ -27,28 +42,21 @@ body {
     align-items: center;
     gap: 0.5rem;
     padding: 0.35rem;
-    background: var(--bg-white);
-    border-radius: 10px;
-    box-shadow: var(--shadow);
     margin: 10px;
 }
 
 .site-name {
     font-weight: bold;
     white-space: nowrap;
-    background: var(--bg-white);
-    box-shadow: var(--shadow);
     padding: 5px 10px;
-    border: 1px solid #808080;
-    border-radius: 10px;
 }
 
 .hamburger {
     margin-left: auto;
     width: 40px;
     height: 40px;
-    border: 1px solid #aaaaaa;
-    background: #e5e5e5;
+    border: 1px solid var(--border-color);
+    background: var(--bg-light);
     color: var(--text-dark);
     cursor: pointer;
 }
@@ -70,7 +78,7 @@ body {
     right: 20px;
     flex-direction: column;
     gap: 2px;
-    background: #f5f5f5;
+    background: var(--bg-light);
     padding: 10px;
     border: 1px solid var(--border-color);
     box-shadow: var(--shadow);
@@ -97,10 +105,7 @@ body {
 }
 
 h1 {
-    background: var(--bg-white);
     padding: 10px;
-    border-radius: 10px;
-    box-shadow: var(--shadow);
     margin: 10px;
 }
 
@@ -141,13 +146,12 @@ h1 {
     padding: 10px;
     display: flex;
     flex-direction: column;
-    background: #f9f9f9;
+    background: var(--bg-light);
 }
 
 .business-card-header {
     margin-bottom: 10px;
     border-bottom: 1px solid var(--border-color);
-    background: var(--bg-light);
     padding: 5px;
 }
 
@@ -167,7 +171,7 @@ h1 {
 .business-card-image {
     width: 100px;
     height: 80px;
-    background: #e0e0e0;
+    background: var(--border-color);
     margin-right: 10px;
     object-fit: cover;
 }
@@ -187,7 +191,7 @@ footer {
     background: var(--bg-light);
     padding: 20px;
     text-align: center;
-    border-top: 1px solid #dddddd;
+    border-top: 1px solid var(--border-color);
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -198,7 +202,7 @@ footer {
 .footer-right p {
     margin: 5px 0;
     font-size: 14px;
-    color: #333333;
+    color: var(--text-dark);
 }
 
 .social-links {
@@ -235,15 +239,15 @@ footer {
     transform: translate(-50%, -50%);
     text-align: center;
     color: var(--bg-white);
-    background: rgba(0, 0, 0, 0.6);
+    background: #00000099;
     padding: 20px;
     border-radius: 10px;
 }
 
 .hero-text h1 {
     font-size: 36px;
-    margin-bottom: 10px;
-    background: transparent;
+    background: none;
+    border: none;
     box-shadow: none;
 }
 
@@ -252,17 +256,26 @@ footer {
     margin-bottom: 15px;
 }
 
-.cta-button {
-    display: inline-block;
+.cta-button,
+input[type="submit"],
+.place-card button {
     background: var(--primary);
     color: var(--bg-white);
-    padding: 10px 20px;
+    border: none;
     border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.cta-button {
+    display: inline-block;
+    padding: 10px 20px;
     text-decoration: none;
     font-size: 18px;
 }
 
-.cta-button:hover {
+.cta-button:hover,
+input[type="submit"]:hover {
     background: var(--primary-dark);
 }
 
@@ -283,9 +296,6 @@ footer {
 
 .cards {
     padding: 20px;
-    border: 1px solid var(--border-color);
-    border-radius: 10px;
-    box-shadow: var(--shadow);
     background: #fff8dc;
 }
 
@@ -295,7 +305,7 @@ footer {
 }
 
 section {
-    border: 1px solid #000000;
+    border: 1px solid var(--text-dark);
     background: var(--bg-white);
     border-radius: 10px;
     text-align: center;
@@ -321,7 +331,7 @@ section #temperature {
 
 .forecast-card {
     padding: 10px;
-    background: #f1f5f9;
+    background: var(--bg-light);
     border-radius: 10px;
     color: var(--primary);
 }
@@ -334,10 +344,7 @@ section #temperature {
 .spotlight-card {
     margin: 15px 0;
     padding: 20px;
-    border: 1px solid #808080;
-    border-radius: 10px;
     text-align: center;
-    background: var(--bg-white);
 }
 
 .spotlight-card img {
@@ -364,9 +371,6 @@ section #temperature {
     max-width: 800px;
     margin: 40px auto;
     padding: 20px;
-    background: var(--bg-white);
-    border: 1px solid #808080;
-    box-shadow: var(--shadow);
 }
 
 .form-section,
@@ -390,10 +394,9 @@ input[type="tel"],
 textarea {
     width: 100%;
     height: 40px;
-    margin-top: 4px;
-    margin-bottom: 15px;
+    margin: 4px 0 15px;
     padding: 10px;
-    border: 1px solid #808080;
+    border: 1px solid var(--border-color);
     border-radius: 4px;
 }
 
@@ -405,16 +408,6 @@ textarea {
 input[type="submit"] {
     width: 100%;
     height: 42px;
-    background: var(--primary);
-    color: var(--bg-white);
-    border: none;
-    border-radius: 4px;
-    cursor: pointer;
-    font-weight: bold;
-}
-
-input[type="submit"]:hover {
-    background: var(--primary-dark);
 }
 
 .membership-cards {
@@ -424,11 +417,7 @@ input[type="submit"]:hover {
 }
 
 div.card {
-    background: var(--bg-white);
-    border: 1px solid #808080;
     padding: 20px;
-    border-radius: 4px;
-    box-shadow: var(--shadow);
     animation: fadeIn 1s ease both;
 }
 
@@ -469,13 +458,13 @@ dialog {
 }
 
 dialog::backdrop {
-    background: rgba(0, 0, 0, 0.5);
+    background: #00000080;
 }
 
 dialog .modal-content {
     background: var(--bg-white);
     padding: 20px;
-    border: 1px solid #808080;
+    border: 1px solid var(--border-color);
     border-radius: 8px;
 }
 
@@ -495,7 +484,7 @@ dialog .modal-content {
 
 /* DISCOVER PAGE */
 .visitor-banner {
-    background-color: var(--primary-dark);
+    background: var(--primary-dark);
     color: var(--bg-white);
     padding: 0.85rem 1rem;
     margin: 1rem;
@@ -507,11 +496,10 @@ dialog .modal-content {
 .area-info {
     margin: 1rem;
     padding: 1rem;
-    background-color: var(--bg-white);
+    background: var(--bg-white);
     border-left: 4px solid var(--primary);
     border-radius: 4px;
 }
-
 
 #allplaces {
     display: grid;
@@ -529,7 +517,7 @@ dialog .modal-content {
         "location"
         "action";
     border: 1px solid var(--border-color);
-    background-color: var(--border-color);
+    background: var(--border-color);
     border-radius: 8px;
     overflow: hidden;
     padding-bottom: 1rem;
@@ -572,10 +560,4 @@ dialog .modal-content {
     grid-area: action;
     margin: 0 1rem;
     padding: 0.65rem 1rem;
-    background-color: var(--primary);
-    color: var(--bg-white);
-    border: none;
-    border-radius: 4px;
-    font-weight: 600;
-    cursor: pointer;
 }

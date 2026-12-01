@@ -25,22 +25,20 @@
 
     .navigation a {
         padding: 0.4rem 0.6rem;
-        color: #000000;
+        color: var(--text-dark);
         background: none;
         border-bottom: none;
     }
 
     .navigation a:hover {
-        color: #0056b3;
+        color: var(--primary);
         text-decoration: underline;
-        background: none;
     }
 
     .navigation a.active {
-        color: #000000;
+        color: var(--text-dark);
         font-weight: bold;
-        border-bottom: 2px solid #0056b3;
-        background: none;
+        border-bottom: 2px solid var(--primary);
     }
 
     .business-grid,
@@ -85,17 +83,12 @@
         text-align: left;
         padding: 20px 40px;
     }
-
-
 }
 
-/* DISCOVER PAGE */
 @media only screen and (min-width: 1025px) {
-
     #allplaces {
         grid-template-columns: 1fr 1fr;
         gap: 1.5rem;
-        max-width: 100%;
         margin: 1.5rem auto;
     }
 
@@ -109,7 +102,7 @@
     }
 
     .place-card h2 {
-        border-bottom: 1px solid #e0e0e0;
+        border-bottom: 1px solid var(--border-color);
         padding-bottom: 0.5rem;
     }
 
