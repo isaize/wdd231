@@ -1,0 +1,39 @@
+/* Responsive Breakpoints */
+@media (min-width: 768px) {
+    .menu-toggle-button {
+        display: none;
+    }
+
+    .primary-nav {
+        display: block;
+        width: auto;
+    }
+
+    .nav-list {
+        flex-direction: row;
+        padding: 0;
+        gap: 0.5rem;
+    }
+
+    .hero-grid {
+        grid-template-columns: 1.2fr 0.8fr;
+    }
+
+    .card-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .split-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .footer-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+@media (min-width: 1024px) {
+    .card-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}

@@ -1,0 +1,162 @@
+[
+    {
+        "id": "svc-01",
+        "title": "Starter Business Landing Page",
+        "category": "Frontend Web",
+        "price": "$220",
+        "timeline": "4 Days",
+        "summary": "Clean, single-page responsive website built with semantic HTML5 and modern CSS.",
+        "deliverables": "Mobile-first layout, contact section, fast loading speed, and basic SEO meta tags.",
+        "idealFor": "Freelancers, tutors, barbershops, and new local startups."
+    },
+    {
+        "id": "svc-02",
+        "title": "3-to-5 Page Small Business Website",
+        "category": "Frontend Web",
+        "price": "$250",
+        "timeline": "1 Week",
+        "summary": "Complete multi-page informational website with mobile hamburger navigation and accessible contrast.",
+        "deliverables": "Home, Services, About, and Contact pages validated with W3C and WAVE tools.",
+        "idealFor": "Local shops, clinics, churches, and community organizations."
+    },
+    {
+        "id": "svc-03",
+        "title": "Personal Portfolio & CV Website",
+        "category": "Frontend Web",
+        "price": "$150",
+        "timeline": "3 Days",
+        "summary": "Responsive online portfolio to showcase projects, skills, and downloadable resumes.",
+        "deliverables": "Project gallery grid, responsive navigation, social links, and GitHub Pages setup.",
+        "idealFor": "Students, graduates, photographers, and independent tradespeople."
+    },
+    {
+        "id": "svc-04",
+        "title": "Website Speed & Accessibility Cleanup",
+        "category": "Frontend Web",
+        "price": "$100",
+        "timeline": "2 Days",
+        "summary": "Fix broken mobile layouts, compress heavy images to WebP, and improve color contrast.",
+        "deliverables": "Lighthouse performance fixes, alt-text audit, and semantic HTML cleanup.",
+        "idealFor": "Small businesses with slow or hard-to-read existing websites."
+    },
+    {
+        "id": "svc-05",
+        "title": "Interactive Product & Price Catalog",
+        "category": "JavaScript Apps",
+        "price": "$220",
+        "timeline": "1 Week",
+        "summary": "Dynamic JSON-driven product catalog with category filter buttons and detail modals.",
+        "deliverables": "Filterable item cards, accessible popup modal specs, and local JSON data file.",
+        "idealFor": "Hardware stores, bakeries, boutiques, and spare-parts dealers."
+    },
+    {
+        "id": "svc-06",
+        "title": "Simple Expense & Sales Tracker",
+        "category": "JavaScript Apps",
+        "price": "$200",
+        "timeline": "1 Week",
+        "summary": "Browser-based daily income and expense log using LocalStorage so data stays saved offline.",
+        "deliverables": "Add/delete entries, automatic totals calculation, and clean printable view.",
+        "idealFor": "Tuck-shops, market vendors, and sole proprietors."
+    },
+    {
+        "id": "svc-07",
+        "title": "Customer Quote & Booking Form",
+        "category": "JavaScript Apps",
+        "price": "$110",
+        "timeline": "3 Days",
+        "summary": "Accessible HTML form with client-side validation and instant confirmation summary page.",
+        "deliverables": "Custom input fields, accessible labels, and URL-parameter confirmation receipt.",
+        "idealFor": "Salons, repair technicians, and event planners."
+    },
+    {
+        "id": "svc-08",
+        "title": "Club & Society Member Directory",
+        "category": "JavaScript Apps",
+        "price": "$190",
+        "timeline": "5 Days",
+        "summary": "Searchable and filterable member directory with grid/list view toggle.",
+        "deliverables": "JSON member database, responsive cards, and quick contact modal.",
+        "idealFor": "Business chambers, youth clubs, and alumni associations."
+    },
+    {
+        "id": "svc-09",
+        "title": "ESP32 Garden Soil Moisture Monitor",
+        "category": "Junior IoT & Hardware",
+        "price": "$150",
+        "timeline": "1 Week",
+        "summary": "Entry-level micro-controller sensor setup that reads soil moisture on an I2C LCD screen.",
+        "deliverables": "ESP32 board setup, capacitive moisture sensor, LCD readout, and Blynk mobile alert.",
+        "idealFor": "Small greenhouses, home gardens, and school agriculture plots."
+    },
+    {
+        "id": "svc-10",
+        "title": "Room Temperature & Humidity Logger",
+        "category": "Junior IoT & Hardware",
+        "price": "$140",
+        "timeline": "5 Days",
+        "summary": "Digital DHT22/BME280 sensor unit displaying live temperature and humidity levels.",
+        "deliverables": "Calibrated sensor wiring, local LCD display, and mobile dashboard view.",
+        "idealFor": "Poultry brooders, mushroom rooms, and storerooms."
+    },
+    {
+        "id": "svc-11",
+        "title": "Water Tank Level Indicator",
+        "category": "Junior IoT & Hardware",
+        "price": "$170",
+        "timeline": "1 Week",
+        "summary": "Ultrasonic distance sensor mounted on water tanks to show percentage full.",
+        "deliverables": "Waterproof ultrasonic probe, LED/LCD level gauge, and low-water buzzer alert.",
+        "idealFor": "Homes, clinics, and small commercial properties."
+    },
+    {
+        "id": "svc-12",
+        "title": "Smart Relay Light & Pump Timer",
+        "category": "Junior IoT & Hardware",
+        "price": "$160",
+        "timeline": "1 Week",
+        "summary": "Automated schedule controller for security lights or small irrigation pumps.",
+        "deliverables": "ESP32 relay module, manual override switch, and Wi-Fi schedule control.",
+        "idealFor": "Residential yards, small nurseries, and security lighting."
+    },
+    {
+        "id": "svc-13",
+        "title": "GitHub Pages & Custom Domain Setup",
+        "category": "Setup & Maintenance",
+        "price": "$60",
+        "timeline": "2 Days",
+        "summary": "Deploy static websites on free fast hosting and connect a custom .co.zw or .com domain.",
+        "deliverables": "DNS configuration, HTTPS SSL activation, and repository deployment workflow.",
+        "idealFor": "Small businesses wanting zero-cost reliable static hosting."
+    },
+    {
+        "id": "svc-14",
+        "title": "Business Email & Profile Setup",
+        "category": "Setup & Maintenance",
+        "price": "$70",
+        "timeline": "2 Days",
+        "summary": "Set up professional branded email addresses and optimize Google Business listings.",
+        "deliverables": "Domain email routing, signature template, and Google Maps pin setup.",
+        "idealFor": "Local shops and service providers building online credibility."
+    },
+    {
+        "id": "svc-15",
+        "title": "Monthly Website Content Updates",
+        "category": "Setup & Maintenance",
+        "price": "$50",
+        "timeline": "Monthly",
+        "summary": "Ongoing text edits, new photo uploads, and backup checks for existing client sites.",
+        "deliverables": "Up to 4 content updates per month, broken-link checks, and code backups.",
+        "idealFor": "Busy business owners who prefer hands-off website upkeep."
+    },
+    {
+        "id": "svc-16",
+        "title": "Website Wireframe & Site Plan Package",
+        "category": "Setup & Maintenance",
+        "price": "$65",
+        "timeline": "3 Days",
+        "summary": "Structured sitemap, WCAG color palette selection, and mobile/desktop wireframes.",
+        "deliverables": "Mobile & desktop wireframe diagrams, typography guide, and content checklist.",
+        "idealFor": "Clients planning a new website before full development begins."
+    }
+]

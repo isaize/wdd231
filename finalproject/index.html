@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>iSai Tech | Junior Web Developer &amp; IoT Solutions in Mutare</title>
+    <meta name="description"
+        content="iSai Tech offers affordable responsive websites, JavaScript web apps, and beginner-friendly ESP32 IoT setups by junior developer Innocent Saize in Mutare, Zimbabwe.">
+    <meta name="author" content="Innocent Saize">
+
+    <meta property="og:title" content="iSai Tech | Web Development &amp; Smart IoT Solutions">
+    <meta property="og:description"
+        content="Clean, responsive websites, interactive web apps, and practical ESP32 sensor projects built for local businesses.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://isaize.github.io/wdd231/finalproject/index.html">
+    <meta property="og:image" content="https://isaize.github.io/wdd231/finalproject/images/hero-showcase.webp">
+
+    <link rel="icon" href="favicon.ico">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@600;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="styles/normalize.css">
+    <link rel="stylesheet" href="styles/small.css">
+    <link rel="stylesheet" href="styles/large.css">
+    <script type="module" src="scripts/main.js"></script>
+</head>
+
+<body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <header class="site-header">
+        <div class="page-container header-inner">
+            <a class="brand-link" href="index.html">
+                <img class="brand-logo" src="images/isaitech-logo.webp" alt="iSai Tech Logo" width="44" height="44">
+                <span class="brand-text-group">
+                    <span class="brand-name">iSai Tech</span>
+                    <span class="brand-tagline">Web Development &amp; IoT Solutions</span>
+                </span>
+            </a>
+
+            <button id="menu-toggle" class="menu-toggle-button" type="button" aria-expanded="false"
+                aria-controls="primary-navigation" aria-label="Toggle navigation menu">
+                ☰
+            </button>
+
+            <nav id="primary-navigation" class="primary-nav" aria-label="Main Navigation">
+                <ul class="nav-list">
+                    <li><a class="nav-link active-page" href="index.html" aria-current="page">Home</a></li>
+                    <li><a class="nav-link" href="services.html">Services</a></li>
+                    <li><a class="nav-link" href="about.html">About</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <div class="awareness-marquee" role="region" aria-label="Service Announcements and Availability">
+        <div class="marquee-track">
+            <span> Currently Booking New Web &amp; ESP32 IoT Projects for December &amp; January!</span>
+            <span aria-hidden="true">|</span>
+            <span> Special Starter Offer: 3-Page Small Business Websites Starting at $250</span>
+            <span aria-hidden="true">|</span>
+            <span> Fast, Mobile-Friendly Sites Built to Load Quickly on Local Mobile Data</span>
+            <span aria-hidden="true">|</span>
+            <span> Based in Mutare, Zimbabwe. Serving Local &amp; Remote Clients</span>
+            <span aria-hidden="true">|</span>
+        </div>
+    </div>
+
+    <main id="main-content">
+        <section class="hero-banner">
+            <img class="hero-background-image" src="images/hero-showcase.webp"
+                alt="iSai Tech responsive web development and ESP32 micro-controller workstation" width="1200"
+                height="600" fetchpriority="high">
+            <div class="hero-overlay">
+                <div class="page-container">
+                    <div class="hero-content">
+                        <h1 class="hero-title">Clean Websites, Practical Web Apps &amp; Smart IoT Setups</h1>
+                        <p class="hero-description">
+                            Hi, I’m Innocent Saize, a junior full-stack web developer in Mutare, Zimbabwe.
+                            Through iSai Tech, I build fast, mobile-friendly websites and affordable ESP32 sensor
+                            systems
+                            tailored for small businesses and local projects.
+                        </p>
+                        <div class="hero-actions">
+                            <a class="button-primary" href="services.html">Browse 16 Services</a>
+                            <a class="button-secondary" href="about.html#quote-section">Request a Quote</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="content-section">
+            <div class="page-container">
+                <h2 class="section-heading">Popular Services</h2>
+                <div id="featured-services-grid" class="card-grid" aria-live="polite">
+
+                </div>
+            </div>
+        </section>
+
+        <section class="content-section">
+            <div class="page-container split-grid">
+                <article class="info-card">
+                    <h2>Built With Modern Web Standards</h2>
+                    <p>
+                        Every site is coded from scratch using semantic HTML, clean CSS, and JavaScript, no heavy
+                        templates, so your pages load quickly on mobile data and meet accessibility contrast standards.
+                    </p>
+                    <a class="button-primary" href="about.html">Meet the Developer</a>
+                </article>
+
+                <figure class="media-card">
+                    <img class="feature-image" src="images/lab-preview.webp" alt="image of the lab" width="640"
+                        height="360" loading="lazy">
+                </figure>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="page-container footer-grid">
+            <div>
+                <h2 class="footer-heading">iSai Tech</h2>
+                <p>Affordable responsive websites, JavaScript tools, and entry-level IoT automation in Mutare, Zimbabwe.
+                </p>
+            </div>
+
+            <div>
+                <h2 class="footer-heading">Quick Links</h2>
+                <ul class="footer-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="attributions.html">Attributions</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h2 class="footer-heading">Connect &amp; Demo</h2>
+                <ul class="footer-links">
+                    <li>Email: isaize0@gmail.com</li>
+                    <li>Location: Mutare, Zimbabwe</li>
+                    <li><a href="https://www.loom.com/" target="_blank" rel="noopener noreferrer">WDD 231 Project
+                            Video</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="page-container footer-bottom">
+            <span>&copy; <span id="current-year">2026</span> iSai Tech | Innocent Saize | WDD 231</span>
+            <div class="social-links">
+                <a href="https://facebook.com/innocentsaize" target="_blank" rel="noopener noreferrer"
+                    aria-label="Facebook">
+                    <img src="images/facebook.svg" alt="Facebook" width="32" height="32" loading="lazy">
+                </a>
+                <a href="https://linkedin.com/in/innocentsaize" target="_blank" rel="noopener noreferrer"
+                    aria-label="LinkedIn">
+                    <img src="images/linkedin.svg" alt="LinkedIn" width="32" height="32" loading="lazy">
+                </a>
+                <a href="https://wa.me/263771905851" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
+                    <img src="images/whatsapp.svg" alt="WhatsApp" width="32" height="32" loading="lazy">
+                </a>
+                <a href="https://github.com/isaize/wdd231" target="_blank" rel="noopener noreferrer"
+                    aria-label="GitHub">
+                    <img src="images/gitlab.svg" alt="GitHub" width="32" height="32" loading="lazy">
+                </a>
+            </div>
+            <span>Last Modified: <span id="last-modified"></span></span>
+        </div>
+    </footer>
+</body>
+
+</html>
