@@ -1,8 +1,11 @@
+let menuReady = false;
+
 export function initializeSiteShell() {
     const menuButton = document.querySelector("#menu-toggle");
     const primaryNav = document.querySelector("#primary-navigation");
 
-    if (menuButton && primaryNav) {
+    if (menuButton && primaryNav && !menuReady) {
+        menuReady = true;
         menuButton.addEventListener("click", () => {
             const isOpen = primaryNav.classList.toggle("nav-open");
             menuButton.setAttribute("aria-expanded", String(isOpen));
